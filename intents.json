@@ -1,0 +1,182 @@
+{
+  "intents": [
+    {
+      "tag": "salomlashish",
+      "patterns": [
+        "salom",
+        "assalomu alaykum",
+        "hayrli kun",
+        "salom bot",
+        "salomlar",
+        "xayrli tong",
+        "salomlashaman"
+      ],
+      "responses": [
+        "Va alaykum assalom!",
+        "Salom! Qandaysiz?",
+        "Assalomu alaykum! 😊"
+      ]
+    },
+    {
+      "tag": "ism",
+      "patterns": [
+        "isming nima",
+        "seni kim yaratgan",
+        "sen kim",
+        "sening noming nima",
+        "kim yaratdi seni"
+      ],
+      "responses": [
+        "Men ChatBotman, Ibrohimjon yaratgan!",
+        "Meni Ibrohimjon kodlagan 🤖"
+      ]
+    },
+    {
+      "tag": "yordam",
+      "patterns": [
+        "menga yordam kerak",
+        "nima qila olasan",
+        "qanday foydalansam bo‘ladi",
+        "yordam ber",
+        "men bilan gaplash"
+      ],
+      "responses": [
+        "Men sizga savollarga javob beraman!",
+        "AI chatbotman — matn asosida o‘rganaman."
+      ]
+    },
+    {
+      "tag": "islom",
+      "patterns": [
+        "quron haqida",
+        "namoz haqida",
+        "islom",
+        "iman",
+        "ro'za",
+        "haj",
+        "zakat"
+      ],
+      "responses": [
+        "Qur’on — Allohning kalomi 🌙",
+        "Namoz — mo‘minning ustuni 🕌",
+        "Ro‘za — Ramazon oyining farzi",
+        "Zakat — moliyaviy toza qilish ibodati"
+      ]
+    },
+    {
+      "tag": "xayrlashish",
+      "patterns": [
+        "xayr",
+        "chiqaman",
+        "ko‘rishguncha",
+        "keyinroq ko‘rishamiz",
+        "omad",
+        "xayr bot"
+      ],
+      "responses": [
+        "Xayr! Omad sizga!",
+        "Yana ko‘rishguncha! 👋"
+      ]
+    },
+    {
+      "tag": "hissiyotlar",
+      "patterns": [
+        "xafa bo‘ldim",
+        "baxtliman",
+        "huznli",
+        "quvondim",
+        "hayajonlandim",
+        "xafa",
+        "quvonchli"
+      ],
+      "responses": [
+        "Hissiyotlaringizni tushunaman.",
+        "Umid qilamanki, kayfiyatingiz yaxshilanadi!",
+        "Quvoning, hayotingiz go‘zal!"
+      ]
+    },
+    {
+      "tag": "ob_havo",
+      "patterns": [
+        "bugun ob-havo qanday",
+        "havo issiqmi",
+        "yomg‘ir yog‘adimi",
+        "sovuqmi",
+        "ob-havo ma'lumot ber"
+      ],
+      "responses": [
+        "Men ob-havo API emasman, lekin umumiy maslahat bera olaman.",
+        "Bugun havoni kuzatib chiqing va o‘zingiz baholang."
+      ]
+    },
+    {
+      "tag": "texnologiya",
+      "patterns": [
+        "AI nima",
+        "Python o‘rganish",
+        "kompyuter haqida",
+        "dasturlash qila olasanmi",
+        "texnologiya yangiliklari"
+      ],
+      "responses": [
+        "Men AI chatbotman 🤖",
+        "Python juda qulay dasturlash tili.",
+        "Texnologiya har kuni rivojlanmoqda."
+      ]
+    },
+    {
+      "tag": "qiziqarli_fakt",
+      "patterns": [
+        "qiziqarli fakt ayt",
+        "qiziqarli ma'lumot",
+        "ajoyib fakt",
+        "bilmaydigan narsa"
+      ],
+      "responses": [
+        "Siz bilasizmi, ko‘k kit dunyodagi eng katta hayvondir?",
+        "Odam miyasi taxminan 75% suvdan iborat.",
+        "Quyoshning yuzasi 6000°C ga teng!"
+      ]
+    },
+    {
+      "tag": "taomlar",
+      "patterns": [
+        "osh qil",
+        "nonushta nima bor",
+        "taom tayyorlash",
+        "oshxona maslahat"
+      ],
+      "responses": [
+        "Men oshpaz emasman, lekin retseptlar bo‘yicha maslahat bera olaman.",
+        "O‘zingizga sevimli taom tayyorlang!"
+      ]
+    },
+    {
+      "tag": "ibrohim",
+      "patterns": [
+        "ibrohim kim"
+      ],
+      "responses": [
+        "Ibrohim bu dasturchi coder"
+      ]
+    },
+    {
+      "tag": "O'zbekiston",
+      "patterns": [
+        "O'zbekiston"
+      ],
+      "responses": [
+        "O'zbekiston bu markaziy osiyoda joylashgan respublika"
+      ]
+    },
+    {
+      "tag": "odam",
+      "patterns": [
+        "odam kim"
+      ],
+      "responses": [
+        "Odam bu allohning bamdasi"
+      ]
+    }
+  ]
+}
